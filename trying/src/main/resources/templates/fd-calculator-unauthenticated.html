@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>FD Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .calculator-container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .info-box {
+            background-color: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            border-radius: 4px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .nav-links {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .nav-links a {
+            color: #007bff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        .login-signup {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 4px;
+            padding: 15px;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>FD Calculator for Everyone</h1>
+        
+        <div class="info-box">
+            <h3>Welcome to our FD Calculator!</h3>
+            <p>This calculator is available to everyone, even without an account. You can use it to calculate Fixed Deposit returns.</p>
+        </div>
+        
+        <div class="login-signup">
+            <p><strong>Want more features?</strong></p>
+            <p>Sign up for an account to access enhanced features and save your calculations!</p>
+            <div class="nav-links">
+                <a th:href="@{/login}">Login</a> | 
+                <a th:href="@{/signup}">Sign Up</a>
+            </div>
+        </div>
+        
+        <div class="nav-links">
+            <a th:href="@{/}">Home</a>
+        </div>
+    </div>
+</body>
+</html> 

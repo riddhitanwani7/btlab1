@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>FD Calculator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .calculator-container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .info-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 4px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        .nav-links {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .nav-links a {
+            color: #007bff;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        .admin-features {
+            background-color: #f8d7da;
+            border: 1px solid #f5c6cb;
+            border-radius: 4px;
+            padding: 15px;
+            margin-top: 20px;
+        }
+        .logout-form {
+            text-align: center;
+            margin-top: 20px;
+        }
+        button {
+            padding: 8px 16px;
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #c82333;
+        }
+        .admin-badge {
+            background-color: #dc3545;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>FD Calculator for Admins <span class="admin-badge">ADMIN</span></h1>
+        
+        <div class="info-box">
+            <h3>Administrator Access</h3>
+            <p>As an administrator, you have full access to all features including:</p>
+            <ul>
+                <li>All user features</li>
+                <li>User management</li>
+                <li>System configuration</li>
+                <li>Analytics and reports</li>
+                <li>Database administration</li>
+            </ul>
+        </div>
+        
+        <div class="admin-features">
+            <h4>Administrative Functions:</h4>
+            <p>You have complete control over the system and can manage all aspects of the application.</p>
+        </div>
+        
+        <div class="nav-links">
+            <a th:href="@{/test}">Dashboard</a> | 
+            <a th:href="@{/}">Home</a>
+        </div>
+        
+        <form class="logout-form" th:action="@{/logout}" method="post">
+            <button type="submit">Logout</button>
+        </form>
+    </div>
+</body>
+</html> 
